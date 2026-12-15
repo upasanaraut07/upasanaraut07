@@ -61,12 +61,9 @@ A Python-based client-server chat application using TCP socket programming, Tkin
 
 ## 🌍 Open Source Contributions
 
-### Ridgehop
-Working on Docker setup documentation to improve project accessibility and developer onboarding.
-
-- **Pull Request:** [#262 – Add Docker Setup Instructions](https://github.com/Joaquincuevas/ridgehop/pull/262)
-- **Repository:** [Joaquincuevas/Ridgehop](https://github.com/Joaquincuevas/ridgehop)
-- **Status:** Awaiting Maintainer Review
+- **Ridgehop:** Contributed Docker setup documentation to improve developer onboarding.
+  - Pull Request: [#262 – Add Docker Setup Instructions](https://github.com/Joaquincuevas/ridgehop/pull/262)
+  - Status: Merged ✅
 
 ---
 
